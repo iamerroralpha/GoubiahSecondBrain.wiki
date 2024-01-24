@@ -1,0 +1,1 @@
+It is pretty obvious man, you need a second brain in order to be like more productive with your life duhhhh
